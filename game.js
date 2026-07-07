@@ -226,10 +226,11 @@ function getLetterStatus(letter, position, guess) {
 
 function renderKeyboard() {
     keyboard.innerHTML = '';
+    const alphabet = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'];
     const rows = [
-        ['Q', 'W', 'E', 'R', 'T', 'Y', 'U', 'I', 'O', 'P'],
-        ['A', 'S', 'D', 'F', 'G', 'H', 'J', 'K', 'L'],
-        ['Enter', 'Z', 'X', 'C', 'V', 'B', 'N', 'M', 'Backspace']
+        alphabet.slice(0, 9),
+        alphabet.slice(9, 18),
+        ['Enter', ...alphabet.slice(18), 'Backspace']
     ];
 
     rows.forEach(row => {
